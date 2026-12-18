@@ -1,0 +1,7 @@
+short_name,name,url
+# Ejemplo para Argentina: radios típicas de donde pescar el relato.
+# Copiá a ~/.config/boothswap/stations.csv (o sumalas a tu archivo).
+# Las URLs cambian sin aviso; si una deja de andar, buscá el stream actual de la emisora.
+lared,AM 0910 Radio La Red,https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC.aac
+mitre,AM 0790 Radio Mitre,http://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC_SC
+cadena3,FM 099.1 Cadena 3,https://playerservices.streamtheworld.com/api/livestream-redirect/radio3.mp3

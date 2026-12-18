@@ -52,6 +52,8 @@ short_name,name,url
 paradise,Radio Paradise,https://stream.radioparadise.com/aac-320
 ```
 
+For Argentine football there is also `stations.example.es_AR.csv` (La Red, Mitre, Cadena 3).
+
 ## Usage
 
 ```
